@@ -1,0 +1,7 @@
+column_name,description,example
+charge_code,Unique hospital charge code identifier,HC-1001
+department,Hospital department responsible for the charge,Cardiology
+service_line,Service or procedure category,ECG
+fee,Charge amount associated with the service,150
+description,Short description of the service,Electrocardiogram test
+review_date,Date when the charge record was last reviewed,2026-02-10

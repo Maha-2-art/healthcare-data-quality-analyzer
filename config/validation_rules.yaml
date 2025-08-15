@@ -1,0 +1,25 @@
+required_columns:
+  - charge_code
+  - department
+  - service_line
+  - fee
+  - description
+  - review_date
+
+stale_review_days: 365
+
+naming_standard:
+  charge_code_prefix: HC-
+
+severity:
+  duplicate_charge_code: Medium
+  missing_fee: High
+  negative_fee: High
+  blank_description: Medium
+  naming_standard_issue: Low
+  stale_review_date: Medium
+
+quality_score:
+  high_penalty: 5
+  medium_penalty: 3
+  low_penalty: 1

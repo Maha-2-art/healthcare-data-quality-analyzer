@@ -1,0 +1,11 @@
+charge_code,department,service_line,fee,description,review_date
+HC-1001,Cardiology,ECG,150,Electrocardiogram test,2026-02-10
+HC-1002,Radiology,X-Ray,220,Chest X-Ray,2026-01-15
+HC-1003,Laboratory,Blood Test,85,Complete blood count,2025-12-20
+HC-1003,Laboratory,Blood Test,85,Duplicate complete blood count,2025-12-20
+RAD-2040,Radiology,MRI,1200,MRI scan,2024-01-02
+HC-1050,Emergency,Triage,,Emergency triage assessment,2026-03-01
+HC-1077,Pharmacy,Medication,-25,Medication adjustment,2026-02-01
+HC-1091,Outpatient,Consultation,125,,2026-04-01
+HC-1110,Surgery,Minor Procedure,800,Minor outpatient procedure,2023-05-11
+HC-1200,Cardiology,Echo,350,Echocardiogram,2026-05-09
